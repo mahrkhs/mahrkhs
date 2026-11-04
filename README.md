@@ -101,7 +101,7 @@ Robot modeling, simulation and motion planning using ROS2.
 
 [LinkedIn](https://www.linkedin.com/in/mahrukhmahrukh/ )
 
-[Email](mailto:mahrukh.mahrukhnew@gmal.com)
+[Email](mailto:mahrukh.mahrukhnew@gmail.com)
 <!--
 ## 📚 Research & Publications
 
