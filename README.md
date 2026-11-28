@@ -11,30 +11,31 @@ robot simulation, and industrial automation.
 
 ### 🤖 Robotics
 
-![ROS2](https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros)
-![MoveIt](https://img.shields.io/badge/MoveIt-22314E?style=for-the-badge)
-![Gazebo](https://img.shields.io/badge/Gazebo-FF6F00?style=for-the-badge)
-![RViz](https://img.shields.io/badge/RViz-22314E?style=for-the-badge)
+[![ROS2](https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros)](https://docs.ros.org/en/humble/)
+[![MoveIt](https://img.shields.io/badge/MoveIt-22314E?style=for-the-badge)](https://moveit.picknik.ai/humble/index.html)
+[![Gazebo](https://img.shields.io/badge/Gazebo-FF6F00?style=for-the-badge)](https://gazebosim.org/docs/)
+[![RViz](https://img.shields.io/badge/RViz-22314E?style=for-the-badge&logo=ros)](https://github.com/ros2/rviz)
+[![URScript](https://img.shields.io/badge/URScript-009FDA?style=for-the-badge)](https://www.universal-robots.com/manuals/)
+[![UR_RTDE](https://img.shields.io/badge/UR_RTDE-009FDA?style=for-the-badge)](https://sdurobotics.gitlab.io/ur_rtde/)
 
-### 💻 Programming
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks)
-![Simulink](https://img.shields.io/badge/Simulink-FF8C00?style=for-the-badge&logo=mathworks&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+### 💻 Programming & Tools
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://docs.python.org/3/)
+[![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://en.cppreference.com/)
+[![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks)](https://www.mathworks.com/help/matlab/)
+[![Simulink](https://img.shields.io/badge/Simulink-FF8C00?style=for-the-badge&logo=mathworks&logoColor=white)](https://www.mathworks.com/help/simulink/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/doc)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.kernel.org/doc/)
 
 ### 🧩 3D Geometry & Computer-Aided Design
 
-![Trimesh](https://img.shields.io/badge/Trimesh-3D%20Geometry-orange?style=for-the-badge)
-![Open3D](https://img.shields.io/badge/Open3D-3D%20Processing-blue?style=for-the-badge)
-![MeshLab](https://img.shields.io/badge/MeshLab-3D%20Processing-green?style=for-the-badge)
-![Creo](https://img.shields.io/badge/Creo-Parametric-red?style=for-the-badge)
+### 🧩 Geometry & CAD
 
-### ⚙️ Automation
-
-![CODESYS](https://img.shields.io/badge/CODESYS-PLC-blue?style=for-the-badge)
+[![Trimesh](https://img.shields.io/badge/Trimesh-orange?style=for-the-badge)](https://trimesh.org/)
+[![Open3D](https://img.shields.io/badge/Open3D-blue?style=for-the-badge)](https://www.open3d.org/docs/)
+[![MeshLab](https://img.shields.io/badge/MeshLab-green?style=for-the-badge)](https://www.meshlab.net/)
+[![Creo](https://img.shields.io/badge/Creo-red?style=for-the-badge)](https://www.ptc.com/en/products/creo)
 
 
 ---
